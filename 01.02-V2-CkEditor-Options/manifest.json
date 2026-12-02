@@ -1,0 +1,17 @@
+{
+    "editWitoutPostback": false,
+    "index": true,
+	"builderVersion": 2,
+	
+    "templates": {
+        "template": {
+            "type": "single",
+            "title": "builder V2",            
+            "main": {
+                "template": "template.hbs",
+				"clientSideData": false
+            }
+        }
+    }
+
+}
