@@ -1,0 +1,33 @@
+{
+  "type": "object",
+  "properties": {
+    "CKEditor": {
+      "title": "CkEditor No Options",
+      "type": "string"
+    },
+    "CkEditorBasic": {
+      "title": "CKEditor Basic",
+      "type": "string"
+    },
+    "CKEditorStandard": {
+      "title": "CKEditor Standard",
+      "type": "string"
+    },
+    "CKEditorFull": {
+      "title": "CKEditor Full",
+      "type": "string"
+    },
+    "CkEditorCustom1": {
+      "title": "CkEditor Custom 1 \"Small\"",
+      "type": "string"
+    },
+    "CkEditorCustom2": {
+      "title": "CkEditor Custom 2 \"Medium\"",
+      "type": "string"
+    },
+    "CkEditorCustom3": {
+      "title": "CkEditor Custom 3 \"Large\"",
+      "type": "string"
+    }
+  }
+}

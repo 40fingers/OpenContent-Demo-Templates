@@ -1,0 +1,41 @@
+{
+  "fields": {
+    "CKEditor": {
+      "dependencies": {},
+      "type": "ckeditor"
+    },
+    "CkEditorBasic": {
+      "dependencies": {},
+      "type": "ckeditor",
+      "configset": "basic"
+    },
+    "CKEditorStandard": {
+      "dependencies": {},
+      "type": "ckeditor",
+      "configset": "standard"
+    },
+    "CKEditorFull": {
+      "dependencies": {},
+      "type": "ckeditor",
+      "configset": "full"
+    },
+    "CkEditorCustom1": {
+      "dependencies": {},
+      "type": "ckeditor1",
+      "configset": "small",
+      "local": true
+    },
+    "CkEditorCustom2": {
+      "dependencies": {},
+      "type": "ckeditor1",
+      "configset": "medium",
+      "local": true
+    },
+    "CkEditorCustom3": {
+      "dependencies": {},
+      "type": "ckeditor1",
+      "configset": "large",
+      "local": true
+    }
+  }
+}
