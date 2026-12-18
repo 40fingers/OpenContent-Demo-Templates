@@ -1,0 +1,23 @@
+{
+  "type": "object",
+  "properties": {
+    "Name": {
+      "type": "string",
+      "title": "Name"
+    },
+    "Message": {
+      "type": "string",
+      "title": "Message"
+    }, 
+    "Title": {
+      "type": "string",
+      "title": "Title hidden"
+    },
+    "itemId": {
+      "type": "string",
+      "title": "itemId hidden"
+    }
+    
+
+  }
+}
