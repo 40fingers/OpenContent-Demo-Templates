@@ -8,6 +8,14 @@
     },
     "Message": {
       "type": "textarea"
+    },
+    "itemId": {
+      "type": "text",
+      "hidden": true
+    },
+    "itemTitle": {
+      "type": "text",
+      "hidden": true
     }
   }
 }

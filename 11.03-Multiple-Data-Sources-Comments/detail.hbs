@@ -15,14 +15,9 @@
 			</div>
 		</div>
 	</section>
+<footer>
 
-
-
-	<footer>
-
-
-
-		{{#if Collections.Submissions.Items}}
+	{{#if Collections.Submissions.Items}}
 		<div class="oc-comments">
 			<h2 class="oc-comments-title">Article Comments:</h2>
 			{{#each Collections.Submissions.Items}}
@@ -72,8 +67,6 @@
 			// execute some code before submit
 			data.itemId = itemId;
 			data.itemTitle = itemTitle;
-			data.Title = itemTitle;
-			data.approvalEnabled = true;
 		},
 		onSubmited: function (data) {
 			// execute some code after submit

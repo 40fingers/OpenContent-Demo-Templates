@@ -3,6 +3,7 @@
   "builderVersion" : 2,
   "Index": true,
   "deleteFiles": true,
+  
   "templates": {
     "template": {
       "type": "multiple",
