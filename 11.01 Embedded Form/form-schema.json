@@ -5,6 +5,7 @@
       "type": "string",
       "title": "Name"
     },
+       
     "Email": {
       "type": "string",
       "title": "Email"
@@ -16,6 +17,10 @@
     "Message": {
       "type": "string",
       "title": "Message"
+    }
+  , "Title": {
+      "type": "string",
+      "title": "Title hidden"
     }
   }
 }

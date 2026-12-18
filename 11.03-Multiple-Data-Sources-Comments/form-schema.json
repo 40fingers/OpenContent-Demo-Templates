@@ -15,6 +15,14 @@
       "type": "string",
       "title": "Message",
       "required": true
+    },
+    "itemId": {
+      "type": "string",
+      "title": "itemId hidden"
+    },
+    "itemTitle": {
+      "type": "string",
+      "title": "itemTitle hidden"
     }
   }
 }
