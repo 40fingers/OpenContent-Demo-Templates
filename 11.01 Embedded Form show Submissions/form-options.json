@@ -1,0 +1,19 @@
+{
+  "fields": {
+    "Name": {
+      "type": "text"
+    },
+   
+    "Message": {
+      "type": "textarea"
+    },
+     "Title": {
+      "type": "text",
+      "hidden": true
+    },
+    "itemId": {
+      "type": "text",
+      "hidden": true
+    }
+  }
+}
